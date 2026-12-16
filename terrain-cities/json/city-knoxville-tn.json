@@ -1,0 +1,69 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Knoxville, TN",
+ "made": "2026-12-16T20:20:22.732Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 35.96064,
+  "lon": -83.92074
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 183.4,
+  "max": 352.1
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.9,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-09-10",
+   "2026-08-23",
+   "2026-08-25"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-knoxville-tn.png",
+  "glb/city-knoxville-tn.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 4377,
+  "total": 4377,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-knoxville-tn",
+  "name": "Knoxville, TN",
+  "place": "Knoxville",
+  "region": "Tennessee",
+  "state": "TN",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 3,
+  "lat": 35.96064,
+  "lon": -83.92074,
+  "geonameId": 4634946
+ }
+}

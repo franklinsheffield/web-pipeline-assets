@@ -1,0 +1,57 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Clarksville, TN",
+ "made": "2026-12-16T20:25:45.140Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 36.52977,
+  "lon": -87.35945
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 108,
+  "max": 177.7
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.8,
+  "gridN": 1024
+ },
+ "photo": null,
+ "files": [
+  "city-clarksville-tn.png",
+  "glb/city-clarksville-tn.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 3724,
+  "total": 3724,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 1,
+ "city": {
+  "id": "city-clarksville-tn",
+  "name": "Clarksville, TN",
+  "place": "Clarksville",
+  "region": "Tennessee",
+  "state": "TN",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 5,
+  "lat": 36.52977,
+  "lon": -87.35945,
+  "geonameId": 4613868
+ }
+}

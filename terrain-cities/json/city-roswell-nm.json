@@ -1,0 +1,67 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Roswell, NM",
+ "made": "2026-12-16T20:19:26.300Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 33.39437,
+  "lon": -104.52491
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 1076.4,
+  "max": 1101.9
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 4,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-08-02"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-roswell-nm.png",
+  "glb/city-roswell-nm.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 9204,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-roswell-nm",
+  "name": "Roswell, NM",
+  "place": "Roswell",
+  "region": "New Mexico",
+  "state": "NM",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 5,
+  "lat": 33.39437,
+  "lon": -104.52491,
+  "geonameId": 5488441
+ }
+}

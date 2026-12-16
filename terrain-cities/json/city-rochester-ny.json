@@ -1,0 +1,69 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Rochester, NY",
+ "made": "2026-12-16T20:19:40.238Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 43.15478,
+  "lon": -77.61556
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 116.1,
+  "max": 176.2
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.5,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-09-24",
+   "2026-10-19",
+   "2026-09-11"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-rochester-ny.png",
+  "glb/city-rochester-ny.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 11832,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-rochester-ny",
+  "name": "Rochester, NY",
+  "place": "Rochester",
+  "region": "New York",
+  "state": "NY",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 4,
+  "lat": 43.15478,
+  "lon": -77.61556,
+  "geonameId": 5134086
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "São Paulo, Brazil",
+ "made": "2026-12-16T20:21:09.566Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": -23.55673,
+  "lon": -46.62697
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 721,
+  "max": 858
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 4.4,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-08-18",
+   "2026-09-04",
+   "2026-08-23"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-sao-paulo-br.png",
+  "glb/city-sao-paulo-br.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 36376,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-sao-paulo-br",
+  "name": "São Paulo, Brazil",
+  "place": "São Paulo",
+  "region": "São Paulo",
+  "state": null,
+  "country": "Brazil",
+  "countryCode": "BR",
+  "group": "world",
+  "rank": 4,
+  "lat": -23.55673,
+  "lon": -46.62697,
+  "popMax": 18845000,
+  "naturalEarthId": 1159151621
+ }
+}

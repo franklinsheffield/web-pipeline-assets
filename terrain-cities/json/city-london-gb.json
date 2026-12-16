@@ -1,0 +1,70 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "London, United Kingdom",
+ "made": "2026-12-16T20:21:24.562Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 51.50194,
+  "lon": -0.11867
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": -6.5,
+  "max": 28.9
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-11-13",
+   "2026-09-21",
+   "2026-10-01"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-london-gb.png",
+  "glb/city-london-gb.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 19561,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-london-gb",
+  "name": "London, United Kingdom",
+  "place": "London",
+  "region": "Westminster",
+  "state": null,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "group": "world",
+  "rank": 23,
+  "lat": 51.50194,
+  "lon": -0.11867,
+  "popMax": 8567000,
+  "naturalEarthId": 1159151577
+ }
+}

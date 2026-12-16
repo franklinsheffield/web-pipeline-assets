@@ -1,0 +1,69 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Dover, DE",
+ "made": "2026-12-16T20:14:35.666Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 39.15817,
+  "lon": -75.52437
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 0.2,
+  "max": 19.5
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.7,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-10-06",
+   "2026-10-08",
+   "2026-08-07"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-dover-de.png",
+  "glb/city-dover-de.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 7105,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-dover-de",
+  "name": "Dover, DE",
+  "place": "Dover",
+  "region": "Delaware",
+  "state": "DE",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 2,
+  "lat": 39.15817,
+  "lon": -75.52437,
+  "geonameId": 4142290
+ }
+}

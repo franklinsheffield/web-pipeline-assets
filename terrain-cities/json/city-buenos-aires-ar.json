@@ -1,0 +1,70 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Buenos Aires, Argentina",
+ "made": "2026-12-16T20:21:04.666Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": -34.60056,
+  "lon": -58.39948
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": -4,
+  "max": 60.4
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.9,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-11-08",
+   "2026-11-25",
+   "2026-12-12"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-buenos-aires-ar.png",
+  "glb/city-buenos-aires-ar.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 34831,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-buenos-aires-ar",
+  "name": "Buenos Aires, Argentina",
+  "place": "Buenos Aires",
+  "region": "Ciudad de Buenos Aires",
+  "state": null,
+  "country": "Argentina",
+  "countryCode": "AR",
+  "group": "world",
+  "rank": 9,
+  "lat": -34.60056,
+  "lon": -58.39948,
+  "popMax": 12795000,
+  "naturalEarthId": 1159151559
+ }
+}

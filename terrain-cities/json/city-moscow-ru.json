@@ -1,0 +1,70 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Moscow, Russia",
+ "made": "2026-12-16T20:21:23.256Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 55.75411,
+  "lon": 37.61358
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 78.8,
+  "max": 177.1
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 2.7,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-10-20",
+   "2026-09-30",
+   "2026-10-07"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-moscow-ru.png",
+  "glb/city-moscow-ru.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 11875,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-moscow-ru",
+  "name": "Moscow, Russia",
+  "place": "Moscow",
+  "region": "Moskva",
+  "state": null,
+  "country": "Russia",
+  "countryCode": "RU",
+  "group": "world",
+  "rank": 16,
+  "lat": 55.75411,
+  "lon": 37.61358,
+  "popMax": 10452000,
+  "naturalEarthId": 1159151585
+ }
+}

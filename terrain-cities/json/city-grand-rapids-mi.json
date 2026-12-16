@@ -1,0 +1,68 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Grand Rapids, MI",
+ "made": "2026-12-16T20:18:06.809Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 42.96336,
+  "lon": -85.66809
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 178.1,
+  "max": 235.3
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.5,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-09-11",
+   "2026-08-24"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-grand-rapids-mi.png",
+  "glb/city-grand-rapids-mi.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 12180,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-grand-rapids-mi",
+  "name": "Grand Rapids, MI",
+  "place": "Grand Rapids",
+  "region": "Michigan",
+  "state": "MI",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 2,
+  "lat": 42.96336,
+  "lon": -85.66809,
+  "geonameId": 4994358
+ }
+}

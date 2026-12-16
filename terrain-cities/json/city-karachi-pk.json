@@ -1,0 +1,68 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Karachi, Pakistan",
+ "made": "2026-12-16T20:22:14.363Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 24.87194,
+  "lon": 66.98806
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": -8.8,
+  "max": 27
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 4.3,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-09-09"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-karachi-pk.png",
+  "glb/city-karachi-pk.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 57960,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-karachi-pk",
+  "name": "Karachi, Pakistan",
+  "place": "Karachi",
+  "region": "Sind",
+  "state": null,
+  "country": "Pakistan",
+  "countryCode": "PK",
+  "group": "world",
+  "rank": 10,
+  "lat": 24.87194,
+  "lon": 66.98806,
+  "popMax": 12130000,
+  "naturalEarthId": 1159151287
+ }
+}

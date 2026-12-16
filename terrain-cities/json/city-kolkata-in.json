@@ -1,0 +1,68 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Kolkata, India",
+ "made": "2026-12-16T20:21:10.553Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 22.49692,
+  "lon": 88.32273
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": -2,
+  "max": 19.9
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 4.4,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-10-20"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-kolkata-in.png",
+  "glb/city-kolkata-in.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 49683,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-kolkata-in",
+  "name": "Kolkata, India",
+  "place": "Kolkata",
+  "region": "West Bengal",
+  "state": null,
+  "country": "India",
+  "countryCode": "IN",
+  "group": "world",
+  "rank": 7,
+  "lat": 22.49692,
+  "lon": 88.32273,
+  "popMax": 14787000,
+  "naturalEarthId": 1159151617
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "West Jordan, UT",
+ "made": "2026-12-16T20:20:33.578Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 40.60967,
+  "lon": -111.9391
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 1302,
+  "max": 1374
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.6,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-08-07",
+   "2026-08-04"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-west-jordan-ut.png",
+  "glb/city-west-jordan-ut.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 9267,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-west-jordan-ut",
+  "name": "West Jordan, UT",
+  "place": "West Jordan",
+  "region": "Utah",
+  "state": "UT",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 3,
+  "lat": 40.60967,
+  "lon": -111.9391,
+  "geonameId": 5784549
+ }
+}
