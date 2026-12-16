@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=base.css><style>#stage{width:1080px;height:1350px;--acc:var(--gold)}
+.cov{width:600px;height:600px;border-radius:18px;border:4px solid var(--gold);box-shadow:0 0 60px rgba(242,182,60,.35)}
+.sun{width:200px;height:200px;border-radius:50%;background:radial-gradient(circle at 40% 38%,#fff7d6,#f2b63c 60%,#b46a1c);box-shadow:0 0 90px rgba(242,182,60,.6),0 0 220px rgba(255,61,184,.25)}</style>
+<div id=stage><canvas></canvas><div class=grid></div><div class=frame></div><div class=col id=col></div></div>
+<script>
+const B=[
+['c-1575540380978516080.jpg','Treatise on Light','Christiaan Huygens · 1690','Huygens's case that light travels as a wave: wavelets, reflection, refraction and double refraction.'],
+['c-1575540389186641982.jpg','Experimental Determination of the Velocity of Light','Albert A. Michelson · 1878','A young Naval Academy instructor clocks the speed of light with mirrors. He later became the first American to win a science Nobel.'],
+['c-1575540374670151713.jpg','Light Science for Leisure Hours','Richard A. Proctor · 1871','Short popular essays on astronomy, weather and physics by the great Victorian explainer.'],
+['c-1575540398858829934.jpg','The Story of the Heavens','Robert S. Ball · 1886','The Astronomer Royal of Ireland’s grand tour of the Sun, planets, comets and stars.'],
+['c-1575665202433892494.jpg','Astronomy','Andrew Fraknoi & David Morrison','A full modern college astronomy textbook, free and open from OpenStax.'],
+];
+const s=+(new URLSearchParams(location.search).get('s')||1),c=document.getElementById('col');
+if(s==1)c.innerHTML=`<div class=label>Winter Solstice · Dec 21</div><div class=h style="font-size:96px">The longest night</div><div class=sun></div><div class=b style="font-size:60px">Five free books about <span style="color:var(--gold)">light</span>, for the darkest night of the year.</div><div class=foot>SWIPE · FREE IN THE SCIENCE IS MAGIC LIBRARY</div>`;
+else if(s<=6){const [img,t,a,d]=B[s-2];c.style.inset='90px 100px 90px';c.innerHTML=`<div class=label>${s-1} of 5 · Natural Philosophy</div><img class=cov src="${img}"><div class=h style="font-size:${t.length>30?50:64}px">${t}</div><div class="b mono" style="font-size:30px;color:var(--cyan)">${a.toUpperCase()}</div><div class=b style="font-size:46px">${d}</div>`;}
+else c.innerHTML=`<img class=seal2 src=watcher.png style="width:200px;height:200px;border-radius:50%"><div class=h style="font-size:84px">All five are free</div><div class=box><div class=b style="font-size:54px">On the <span style="color:var(--gold)">Natural Philosophy</span> shelf, with 300+ more public-domain books. A new one drops every day.</div></div><div class=b style="font-size:52px">Which would you read first?</div><div class=foot>DISCORD.GG/DSWNTFF3J3</div>`;
+</script><script src=stars.js></script><script src=border.js></script>

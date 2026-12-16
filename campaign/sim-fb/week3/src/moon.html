@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=base.css><style>#stage{width:1080px;height:1350px;--acc:var(--gold)}
+.moon{width:300px;height:300px;border-radius:50%;background:radial-gradient(circle at 38% 35%,#fffbe8,#f2dfa0 55%,#b9a26a);box-shadow:0 0 90px rgba(255,236,170,.55),0 0 200px rgba(242,182,60,.3)}
+.candle{font-size:150px;filter:drop-shadow(0 0 40px rgba(242,182,60,.8))}
+.row{display:flex;gap:28px;align-items:center;text-align:left}.row .n{font:800 64px Cinzel;color:var(--gold);min-width:70px}</style>
+<div id=stage><canvas></canvas><div class=grid></div><div class=frame></div><div class=col id=col></div></div>
+<script>
+const s=+(new URLSearchParams(location.search).get('s')||1),c=document.getElementById('col');
+const S={
+1:`<div class=label>Full Moon Gathering</div><div class=h style="font-size:118px">The Cold Moon</div><div class=moon></div><div class=b style="font-size:62px">Wednesday, Dec 23<br><span style="color:var(--gold)">6:30 PM Arizona</span> · in voice</div><div class=foot>SWIPE FOR THE BOOK</div>`,
+2:`<div class=label>Why 6:30</div><div class=moon style="width:220px;height:220px"></div><div class=h style="font-size:78px">Full at 6:28 PM</div><div class=b style="font-size:56px">December's Cold Moon turns full at 6:28 PM Arizona time, and it is the last supermoon of 2026.</div><div class=b style="font-size:56px">We start two minutes later.</div>`,
+3:`<div class=label>This month's book</div><div class=candle>🕯️</div><div class=h style="font-size:70px">The Chemical History of a Candle</div><div class="b mono" style="font-size:32px;color:var(--cyan)">MICHAEL FARADAY · 1861</div><div class=b style="font-size:52px">Faraday's Christmas Lectures for young people at the Royal Institution: all of chemistry, explained through one burning candle.</div>`,
+4:`<div class=label>How it works</div><div class=h style="font-size:84px">Bring one takeaway</div><div class=box><div class=b style="font-size:52px;display:flex;flex-direction:column;gap:30px">
+<div class=row><span class=n>1</span><span>Read any part of the book. It's public domain and free.</span></div>
+<div class=row><span class=n>2</span><span>Join the voice circle at 6:30 PM Arizona.</span></div>
+<div class=row><span class=n>3</span><span>Answer the roll call: <span style="color:var(--gold)">15 points</span> + the Cold Moon '26 badge.</span></div></div></div>`,
+5:`<img src=watcher.png style="width:220px;height:220px;border-radius:50%"><div class=h style="font-size:88px">Sit with us under the Cold Moon</div><div class=b style="font-size:56px">Free to join. Pick a House, read along, bring a question.</div><div class=foot>DISCORD.GG/DSWNTFF3J3</div>`};
+c.innerHTML=S[s];
+</script><script src=stars.js></script><script src=border.js></script>
