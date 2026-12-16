@@ -1,0 +1,67 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Ankeny, IA",
+ "made": "2026-12-16T20:16:21.257Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 41.72971,
+  "lon": -93.60577
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 273.3,
+  "max": 306
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.6,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-08-11"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-ankeny-ia.png",
+  "glb/city-ankeny-ia.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 11142,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-ankeny-ia",
+  "name": "Ankeny, IA",
+  "place": "Ankeny",
+  "region": "Iowa",
+  "state": "IA",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 5,
+  "lat": 41.72971,
+  "lon": -93.60577,
+  "geonameId": 4846960
+ }
+}

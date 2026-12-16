@@ -1,0 +1,67 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Anchorage, AK",
+ "made": "2026-12-16T20:13:00.871Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 61.21806,
+  "lon": -149.90028
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": -99,
+  "max": 480.1
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 2.3,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-09-03"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-anchorage-ak.png",
+  "glb/city-anchorage-ak.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 4191,
+  "total": 4191,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-anchorage-ak",
+  "name": "Anchorage, AK",
+  "place": "Anchorage",
+  "region": "Alaska",
+  "state": "AK",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 1,
+  "lat": 61.21806,
+  "lon": -149.90028,
+  "geonameId": 5879400
+ }
+}

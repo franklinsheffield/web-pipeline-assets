@@ -1,0 +1,67 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Fort Worth, TX",
+ "made": "2026-12-16T20:20:38.216Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 32.72541,
+  "lon": -97.32085
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 157.4,
+  "max": 216.6
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 4,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-08-16"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-fort-worth-tx.png",
+  "glb/city-fort-worth-tx.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 12787,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-fort-worth-tx",
+  "name": "Fort Worth, TX",
+  "place": "Fort Worth",
+  "region": "Texas",
+  "state": "TX",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 4,
+  "lat": 32.72541,
+  "lon": -97.32085,
+  "geonameId": 4691930
+ }
+}

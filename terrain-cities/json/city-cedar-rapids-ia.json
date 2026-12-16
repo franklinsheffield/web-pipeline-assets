@@ -1,0 +1,67 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Cedar Rapids, IA",
+ "made": "2026-12-16T20:16:19.305Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 42.00833,
+  "lon": -91.64407
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 219.5,
+  "max": 277.9
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.5,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-08-08"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-cedar-rapids-ia.png",
+  "glb/city-cedar-rapids-ia.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 13589,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-cedar-rapids-ia",
+  "name": "Cedar Rapids, IA",
+  "place": "Cedar Rapids",
+  "region": "Iowa",
+  "state": "IA",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 2,
+  "lat": 42.00833,
+  "lon": -91.64407,
+  "geonameId": 4850751
+ }
+}

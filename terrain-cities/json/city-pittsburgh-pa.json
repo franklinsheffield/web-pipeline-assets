@@ -1,0 +1,69 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Pittsburgh, PA",
+ "made": "2026-12-16T20:20:06.768Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 40.44062,
+  "lon": -79.99589
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 215,
+  "max": 382.9
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.6,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-09-07",
+   "2026-08-03",
+   "2026-09-02"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-pittsburgh-pa.png",
+  "glb/city-pittsburgh-pa.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 11504,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-pittsburgh-pa",
+  "name": "Pittsburgh, PA",
+  "place": "Pittsburgh",
+  "region": "Pennsylvania",
+  "state": "PA",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 2,
+  "lat": 40.44062,
+  "lon": -79.99589,
+  "geonameId": 5206379
+ }
+}

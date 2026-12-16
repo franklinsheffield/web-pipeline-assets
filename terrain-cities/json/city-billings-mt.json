@@ -1,0 +1,57 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Billings, MT",
+ "made": "2026-12-16T20:25:45.143Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 45.78329,
+  "lon": -108.50069
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 944.3,
+  "max": 1074.5
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.3,
+  "gridN": 1024
+ },
+ "photo": null,
+ "files": [
+  "city-billings-mt.png",
+  "glb/city-billings-mt.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 7873,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 1,
+ "city": {
+  "id": "city-billings-mt",
+  "name": "Billings, MT",
+  "place": "Billings",
+  "region": "Montana",
+  "state": "MT",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 1,
+  "lat": 45.78329,
+  "lon": -108.50069,
+  "geonameId": 5640350
+ }
+}

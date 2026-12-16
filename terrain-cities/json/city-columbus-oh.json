@@ -1,0 +1,57 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Columbus, OH",
+ "made": "2026-12-16T20:25:45.137Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 39.96118,
+  "lon": -82.99879
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 211,
+  "max": 254.5
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 3.7,
+  "gridN": 1024
+ },
+ "photo": null,
+ "files": [
+  "city-columbus-oh.png",
+  "glb/city-columbus-oh.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 9312,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 1,
+ "city": {
+  "id": "city-columbus-oh",
+  "name": "Columbus, OH",
+  "place": "Columbus",
+  "region": "Ohio",
+  "state": "OH",
+  "country": "United States",
+  "countryCode": "US",
+  "group": "us",
+  "rank": 1,
+  "lat": 39.96118,
+  "lon": -82.99879,
+  "geonameId": 4509177
+ }
+}

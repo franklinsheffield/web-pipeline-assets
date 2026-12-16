@@ -1,0 +1,68 @@
+{
+ "pixelScapeTerrain": 1,
+ "name": "Bogotá, Colombia",
+ "made": "2026-12-16T20:21:20.997Z",
+ "app": "Pixel Scape Terrain Lab (web-pipeline-kit scripts/terrain-cities)",
+ "centre": {
+  "lat": 4.59837,
+  "lon": -74.08529
+ },
+ "sizeM": {
+  "w": 4000,
+  "d": 4000
+ },
+ "turnDeg": 0,
+ "heightM": {
+  "min": 2556.6,
+  "max": 2877.7
+ },
+ "heightScale": 1,
+ "elevation": {
+  "source": "AWS Terrain Tiles",
+  "zoom": 15,
+  "groundStepM": 4.8,
+  "gridN": 1024
+ },
+ "photo": {
+  "source": "Sentinel-2 L2A true colour",
+  "dates": [
+   "2026-08-10"
+  ],
+  "px": [
+   1024,
+   1024
+  ]
+ },
+ "files": [
+  "city-bogota-co.png",
+  "glb/city-bogota-co.glb"
+ ],
+ "credits": [
+  "Elevation: AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1; see github.com/tilezen/joerd attribution)",
+  "Contains modified Copernicus Sentinel data 2026 (ESA), via the Sentinel-2 COGs on AWS (Element 84)",
+  "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings"
+ ],
+ "units": "metres; glTF is Y up, x east, z south, centred on the box",
+ "buildings": {
+  "count": 6000,
+  "total": 63277,
+  "credit": "Buildings: Overture Maps Foundation (overturemaps.org), incl. OpenStreetMap contributors (ODbL), Microsoft and Google open buildings",
+  "release": "2026-11-18.0"
+ },
+ "photoMissing": 0,
+ "city": {
+  "id": "city-bogota-co",
+  "name": "Bogotá, Colombia",
+  "place": "Bogotá",
+  "region": "Bogota",
+  "state": null,
+  "country": "Colombia",
+  "countryCode": "CO",
+  "group": "world",
+  "rank": 27,
+  "lat": 4.59837,
+  "lon": -74.08529,
+  "popMax": 7772000,
+  "naturalEarthId": 1159151601
+ }
+}
