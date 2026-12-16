@@ -1,0 +1,4 @@
+const fs=require('fs');const T=fs.readFileSync('oracle-the-hierophant.html','utf8');
+const C=[['judgement','rws1909-20-judgement.jpeg','XX · Judgement','AWAKENING · RECKONING · A CALLING','Arcanum XX sounds the angel’s trumpet and the sleepers rise, arms open to the sky.','The moment a true calling finally gets your full attention.'],
+['world','rws1909-21-world.jpeg','XXI · The World','COMPLETION · INTEGRATION · WHOLENESS','Arcanum XXI dances inside a laurel wreath, four living creatures watching from every corner.','The moment the whole pattern becomes visible at once.']];
+for(const [slug,img,name,mean,l1,l2] of C){let h=T.replace('rws1909-05-hierophant.jpeg',img).replace(/(id="name"[^>]*>)[^<]*/,`$1${name}`).replace(/(id="mean"[^>]*>)[^<]*/,`$1${mean}`).replace(/(id="l1"[^>]*>)[^<]*/,`$1“${l1}”`).replace(/(id="l2"[^>]*>)[^<]*/,`$1“${l2}”`);fs.writeFileSync(`oracle-the-${slug}.html`,h);}

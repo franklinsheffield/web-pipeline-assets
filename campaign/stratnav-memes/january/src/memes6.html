@@ -1,0 +1,77 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;src:url(inter-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:I;src:url(inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:I;src:url(inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:M;src:url(manrope-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:M;src:url(manrope-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:Q;src:url(cormorant-garamond-latin-500-italic.woff2);font-weight:500;font-style:italic}
+:root{--ink:#141010;--cu:#A89C94;--cream:#FDFAF1;--mut:rgba(253,250,241,.62);--line:rgba(168,156,148,.3);--flame:#F2552C;--navy:#0B5369;--sage:#7FB48F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--cream);font-family:I;margin-bottom:20px;
+ background:radial-gradient(900px 700px at 88% 6%,rgba(11,83,105,.32),transparent 62%),radial-gradient(900px 800px at 0% 100%,rgba(168,156,148,.10),transparent 60%),linear-gradient(180deg,#191414 0%,#141010 60%,#0f0c0c 100%)}
+.s.pin{width:1000px;height:1500px}.s.story{height:1920px}
+canvas.topo{position:absolute;inset:0}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(168,156,148,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(168,156,148,.05) 1px,transparent 1px);background-size:60px 60px}
+.top{position:absolute;top:70px;left:76px;right:76px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.top .lab{font-family:M;font-weight:600;color:var(--cu);font-size:19px;letter-spacing:.3em}
+.wm{height:52px;width:auto;display:block}
+.foot{position:absolute;left:76px;right:76px;bottom:56px;display:flex;justify-content:space-between;font-family:M;font-weight:600;font-size:19px;letter-spacing:.3em;color:var(--mut);border-top:1px solid var(--line);padding-top:20px;z-index:5}
+h1{font-family:M;font-weight:800;font-size:76px;line-height:1.04;letter-spacing:-.02em}
+.cu{font-family:Q;font-style:italic;font-weight:500;color:var(--cream);font-size:1.12em;letter-spacing:0}
+.abs{position:absolute}
+</style></head><body>
+
+<!-- 1. LEFT EXIT 12 -->
+
+<div id="root"></div>
+<script>
+const WM='<img class="wm" src="stratnav-horizontal-reverse.svg" alt="StratNav Marketing">';
+const sec=(name,cls,lab,inner,foot)=>`<section class="s ${cls}" data-name="${name}"><canvas class="topo"></canvas><div class="grid"></div><div class="top"${cls=='story'?' style="top:120px"':''}>${WM}<span class="lab">${lab}</span></div>${inner}<div class="foot"${cls=='story'?' style="bottom:90px"':cls=='pin'?' style="left:70px;right:70px"':''}><span>STRATNAV MARKETING · PHOENIX</span><span>${foot}</span></div></section>`;
+let H='';
+// ---------- FLAGS ----------
+const flag=c=>`<svg viewBox="0 0 40 48" style="width:40px;flex:none"><rect x="4" y="2" width="5" height="46" rx="2" fill="#FDFAF1"/><path d="M9 4 H36 L29 14 L36 24 H9 Z" fill="${c}"/></svg>`;
+const col=(t,c,items)=>`<div style="background:rgba(253,250,241,.045);border:2px solid ${c};border-radius:28px;padding:30px 28px;height:100%"><div style="display:flex;gap:14px;align-items:center;font-family:M;font-weight:800;font-size:44px;color:${c};margin-bottom:18px">${flag(c)}${t}</div>${items.map((x,i)=>`<div style="font-size:38px;font-weight:700;line-height:1.22;padding:22px 0;${i?'border-top:1px solid rgba(168,156,148,.22)':''}">${x}</div>`).join('')}</div>`;
+[['j03-flags-ai-answers','AI SEARCH','Showing up in AI answers',['No FAQ page.','Hours differ site to site.','Services buried in a PDF.','Reviews never name the service.'],['Clear answers to real questions.','Same name, address, hours everywhere.','Each service has its own page.','Reviews that name the service.']],
+ ['j08-flags-facebook-page','YOUR FACEBOOK PAGE','Business Facebook page',['Last post was in 2024.','No hours listed.','Messages left on read.','Blurry profile photo.'],['Posts every week.','Hours match Google.','Replies within a day.','Real photos of real work.']]
+].forEach(([n,lab,title,r,g])=>{H+=sec(n,'',lab,`<div class="abs" style="left:76px;right:76px;top:180px"><h1>${title}<br><span style="color:var(--flame)">red flags</span> vs. <span style="color:var(--sage)">green flags</span></h1></div><div class="abs" style="left:76px;right:76px;top:420px;display:grid;grid-template-columns:1fr 1fr;gap:28px">${col('Red flag','#F2552C',r)}${col('Green flag','#7FB48F',g)}</div>`,'SAVE FOR LATER')});
+// ---------- ICEBERG ----------
+const berg=(title,sub,top2,below)=>{const ys=[720,815,910,1005,1100,1200];return `<div class="abs" style="left:70px;right:70px;top:170px;text-align:center"><h1 style="font-size:80px">${title}</h1><p style="font-size:34px;color:var(--mut);margin-top:14px;font-weight:500">${sub}</p></div>
+<svg class="abs" style="left:0;top:0" width="1000" height="1500" viewBox="0 0 1000 1500"><defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B5369" stop-opacity=".55"/><stop offset="1" stop-color="#06222c" stop-opacity=".95"/></linearGradient><linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDFAF1"/><stop offset="1" stop-color="#cfc6bf"/></linearGradient><linearGradient id="ice2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A89C94" stop-opacity=".55"/><stop offset="1" stop-color="#A89C94" stop-opacity=".18"/></linearGradient></defs>
+<rect x="0" y="640" width="1000" height="860" fill="url(#sea)"/><path d="M0 640 Q60 628 120 640 T240 640 T360 640 T480 640 T600 640 T720 640 T840 640 T960 640 T1080 640" stroke="#FDFAF1" stroke-opacity=".6" stroke-width="4" fill="none"/>
+<polygon points="500,410 600,480 650,540 690,640 310,640 345,560 410,480" fill="url(#ice)"/><polygon points="310,640 690,640 810,790 860,980 820,1170 700,1310 500,1360 300,1310 180,1170 140,980 190,790" fill="url(#ice2)" stroke="#A89C94" stroke-opacity=".6" stroke-width="3"/></svg>
+${[[505,top2[0],1],[590,top2[1],1],...below.map((t,i)=>[ys[i],t,0])].map(([y,t,tp])=>`<div class="abs" style="left:0;right:0;top:${y-30}px;text-align:center"><span style="display:inline-block;font-family:M;font-weight:800;font-size:${tp?36:38}px;padding:10px 26px;border-radius:14px;background:${tp?'#141010':'rgba(20,16,16,.82)'};color:#FDFAF1;border:2px solid ${tp?'#A89C94':'rgba(168,156,148,.55)'}">${t}</span></div>`).join('')}`};
+[['j04-iceberg-phone-ringing','BE CHOSEN','The <span class="cu">"why isn\'t my phone ringing"</span> iceberg','What owners blame vs. what usually costs the call',['Not enough ads','Slow season'],['Missed calls never returned','Wrong hours on Google','Reviews with no replies','Slow site on phones','No prices, not even a range','Leads nobody tracks']],
+ ['j09-iceberg-followers','KNOW THE NUMBERS','The <span class="cu">"we need more followers"</span> iceberg','What owners count vs. what pays the bills',['Followers','Likes'],['Calls','Direction requests','Website clicks','Form fills','Booked jobs','Cost per customer']]
+].forEach(([n,lab,t,s,a,b])=>{H+=`<section class="s pin" data-name="${n}"><div class="grid"></div><div class="top">${WM}<span class="lab">${lab}</span></div>${berg(t,s,a,b)}<div class="foot" style="left:70px;right:70px"><span>STRATNAV MARKETING · PHOENIX</span><span>SAVE THIS</span></div></section>`});
+// ---------- POV ----------
+const phone=inner=>`<div class="abs" style="left:150px;top:720px;width:780px;height:700px;border-radius:70px;background:#0c0a0a;border:10px solid #2b2523;box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 0 2px var(--line);padding:56px 44px">${inner}</div>`;
+const card=x=>`<div style="border-radius:30px;background:rgba(253,250,241,.05);border:2px solid var(--line);padding:34px">${x}</div>`;
+[['j05-pov-ai-search','POV: you ask an AI<br>chatbot about<br><span class="cu">your own business</span>',phone(`<div style="font-family:M;font-weight:800;font-size:36px;margin:6px 0 24px;color:var(--mut)">AI assistant <span style="font-size:22px">(example)</span></div><div style="display:flex;flex-direction:column;gap:22px">${card(`<div style="font-size:32px;font-weight:700;line-height:1.35;text-align:right">What are the hours and prices for your shop?</div>`)}${card(`<div style="font-size:32px;font-weight:500;line-height:1.4">I couldn't find current hours or prices for this business. You may want to call ahead or check another source.</div>`)}</div>`),'AI can only repeat what\'s online. <span style="color:var(--cu)">Publish the answers.</span>'],
+ ['j10-pov-google-calls','POV: you finally open<br>your Google listing\'s<br><span class="cu">performance tab</span>',phone(`<div style="font-family:M;font-weight:800;font-size:40px;margin:6px 0 24px">Last month <span style="font-size:24px;color:var(--mut);font-weight:600">(example)</span></div>${card(`<div style="display:flex;flex-direction:column;gap:24px;font-size:36px;font-weight:700"><div style="display:flex;justify-content:space-between"><span>📞 Calls</span><span>37</span></div><div style="display:flex;justify-content:space-between"><span>🧭 Directions</span><span>52</span></div><div style="display:flex;justify-content:space-between"><span>🌐 Website clicks</span><span>88</span></div><div style="border-top:2px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;color:#F2552C"><span>Calls you returned</span><span>?</span></div></div>`)}`),'It\'s free in your profile. <span style="color:var(--cu)">Look today.</span>']
+].forEach(([n,h,ph,cta])=>{H+=sec(n,'story','POV',`<div class="abs" style="left:76px;right:76px;top:300px"><h1 style="font-size:84px">${h}</h1></div>${ph}<div class="abs" style="left:76px;right:76px;top:1520px;text-align:center;font-family:M;font-weight:800;font-size:46px">${cta}</div>`,'SAVE THIS')});
+// ---------- TIER ----------
+const tiers=T=>T.map(([k,c,it])=>`<div style="display:flex;min-height:128px;border-radius:20px;overflow:hidden;border:2px solid rgba(168,156,148,.3)"><div style="width:120px;flex:none;background:${c};display:flex;align-items:center;justify-content:center;font-family:M;font-weight:800;font-size:60px;color:${k=='D'?'#FDFAF1':'#141010'}">${k}</div><div style="flex:1;background:rgba(253,250,241,.045);display:flex;flex-wrap:wrap;gap:12px;align-content:center;padding:16px">${it.map(x=>`<span style="font-family:M;font-weight:800;font-size:36px;padding:14px 22px;border-radius:14px;background:${k=='S'?'rgba(242,85,44,.16)':k=='D'?'rgba(11,83,105,.35)':'rgba(253,250,241,.06)'};border:2px solid ${c}">${x}</span>`).join('')}</div></div>`).join('');
+const TC=[['S','#F2552C'],['A','#A89C94'],['B','#8a807a'],['C','#6b625d'],['D','#0B5369']];
+[['j02-tier-first-hour','BE FOUND','Tier list: where to spend your <span class="cu">first marketing hour</span> of 2027',[['Google Business Profile','Replying to reviews'],['Tap to call on your site','A page per service'],['Facebook posts'],['New business cards'],['Redesigning the logo']]],
+ ['j07-tier-get-reviews','BE CHOSEN','Tier list: ways to get more <span class="cu">Google reviews</span>',[['Ask in person after the job','Text a direct review link'],['QR code at the counter'],['Email a week later'],['"Review us!" post'],['Buying reviews (against Google\'s rules)']]],
+ ['j12-tier-website-fixes','BE CHOSEN','Tier list: what to fix on your <span class="cu">website</span> first',[['Tap to call on phones','Loads fast'],['Prices or a range','Service area listed'],['Real testimonials'],['Blog posts'],['Autoplay slider']]]
+].forEach(([n,lab,t,rows])=>{H+=sec(n,'',lab,`<div class="abs" style="left:76px;right:76px;top:175px"><h1 style="font-size:64px">${t}</h1></div><div class="abs" style="left:76px;right:76px;top:400px;display:flex;flex-direction:column;gap:14px">${tiers(rows.map((r,i)=>[TC[i][0],TC[i][1],r]))}</div>`,'AGREE?')});
+// ---------- NOBODY ----------
+const tw=(a,b,c)=>`<div class="abs" style="left:76px;right:76px;top:250px;background:#FDFAF1;color:#141010;border-radius:32px;padding:50px 54px;box-shadow:0 30px 80px rgba(0,0,0,.55)"><div style="display:flex;gap:22px;align-items:center"><div style="width:96px;height:96px;border-radius:50%;background:#141010;display:flex;align-items:center;justify-content:center"><img src="sym-bone.svg" style="height:62px;width:auto" alt=""></div><div><div style="font-family:M;font-weight:800;font-size:38px">StratNav Marketing</div><div style="font-size:28px;color:#6b625d;font-weight:500">Phoenix, AZ</div></div></div><div style="font-weight:700;font-size:54px;line-height:1.3;margin-top:44px">Nobody:</div><div style="font-weight:500;font-size:48px;line-height:1.3;margin-top:36px">${a}</div><div style="font-weight:700;font-size:54px;line-height:1.25;margin-top:20px">${b}</div><div style="margin-top:44px;padding-top:26px;border-top:2px solid #e3dcd2;display:flex;gap:60px;font-size:30px;color:#6b625d"><span>💬</span><span>🔁</span><span>♡</span></div></div><div class="abs" style="left:76px;right:76px;top:1110px;text-align:center;font-family:M;font-weight:800;font-size:36px">${c}</div>`;
+[['j01-nobody-resolutions','NEW YEAR','Owners in January:','*sets 14 marketing resolutions, tracks none*','Pick one goal with a number. <span class="cu">Check it weekly.</span>','KNOW THE NUMBERS'],
+ ['j06-nobody-contact-form','BE CHOSEN','Customer at 9 PM: *fills out your contact form*','*form emails an inbox nobody checks*','Test your own form. <span class="cu">Tonight.</span>','BE FOUND'],
+ ['j11-nobody-how-did-you-hear','KNOW THE NUMBERS','Every new customer:','*never gets asked "How did you hear about us?"*','One question shows which marketing works. <span class="cu">Ask it.</span>','KNOW THE NUMBERS']
+].forEach(([n,lab,a,b,c,f])=>{H+=sec(n,'',lab,tw(a,b,c),f)});
+document.getElementById('root').outerHTML=H;
+</script>
+<script>
+// topo
+document.querySelectorAll('canvas.topo').forEach((cv,k)=>{const s=cv.parentElement;cv.width=s.offsetWidth;cv.height=s.offsetHeight;const x=cv.getContext('2d');
+let seed=(k+3)*7919;const r=()=>((seed=(seed*9301+49297)%233280)/233280);
+const cx=cv.width*(0.65+r()*0.3),cy=cv.height*(0.15+r()*0.3);const ph=[r()*6,r()*6,r()*6];
+for(let i=1;i<40;i++){x.beginPath();const R=i*46;for(let a=0;a<=Math.PI*2+0.01;a+=0.02){const w=1+0.13*Math.sin(3*a+ph[0]+i*.12)+0.08*Math.sin(5*a+ph[1])+0.05*Math.sin(9*a+ph[2]+i*.3);const px=cx+Math.cos(a)*R*w*1.15,py=cy+Math.sin(a)*R*w;a?x.lineTo(px,py):x.moveTo(px,py)}
+x.strokeStyle=`rgba(168,156,148,${i%5==0?.16:.07})`;x.lineWidth=i%5==0?2:1.2;x.stroke()}});
+</script></body></html>

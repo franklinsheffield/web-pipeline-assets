@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=base.css><style>#stage{width:1080px;height:1350px;--acc:var(--gold)}
+.cov{width:600px;height:600px;border-radius:18px;border:4px solid var(--gold);box-shadow:0 0 60px rgba(242,182,60,.35)}
+.sun{width:200px;height:200px;border-radius:50%;background:radial-gradient(circle at 40% 38%,#fff7d6,#f2b63c 60%,#b46a1c);box-shadow:0 0 90px rgba(242,182,60,.6),0 0 220px rgba(255,61,184,.25)}</style>
+<div id=stage><canvas></canvas><div class=grid></div><div class=frame></div><div class=col id=col></div></div>
+<script>
+const B=[
+['c-1575578453196013780.jpg','How to Live on 24 Hours a Day','Arnold Bennett · 1908','Short, witty advice for London office workers on using free hours for reading and reflection.'],
+['c-1575668173217210418.jpg','Meditations','Marcus Aurelius · c. 170 CE','A Roman emperor\u2019s private notes to himself on staying calm, fair and focused.'],
+['c-1575578463413342230.jpg','How to Study','George Fillmore Swain','An MIT engineering professor on concentration, note-taking, review and study habits.'],
+['c-1575578648092610671.jpg','The Power of Concentration','Theron Q. Dumont','Exercises to build focus, attention and willpower. Focus is a trainable skill.'],
+['c-1575578582284243025.jpg','As a Man Thinketh','James Allen · 1903','A short essay on how thought shapes character and circumstance.'],
+];
+const s=+(new URLSearchParams(location.search).get('s')||1),c=document.getElementById('col');
+if(s==1)c.innerHTML=`<div class=label>New Year · 2027</div><div class=h style="font-size:96px">Fresh start, free books</div><div class=sun></div><div class=b style="font-size:60px">Five free books for <span style="color:var(--gold)">new habits</span>: time, focus, study and a calmer mind.</div><div class=foot>SWIPE · FREE IN THE SCIENCE IS MAGIC LIBRARY</div>`;
+else if(s<=6){const [img,t,a,d]=B[s-2];c.style.inset='90px 100px 90px';c.innerHTML=`<div class=label>${s-1} of 5 · Library</div><img class=cov src="${img}"><div class=h style="font-size:${t.length>30?50:64}px">${t}</div><div class="b mono" style="font-size:30px;color:var(--cyan)">${a.toUpperCase()}</div><div class=b style="font-size:46px">${d}</div>`;}
+else c.innerHTML=`<img class=seal2 src=watcher.png style="width:200px;height:200px;border-radius:50%"><div class=h style="font-size:84px">All five are free</div><div class=box><div class=b style="font-size:54px">In our free library, with 300+ more public-domain books. A new one drops every day.</div></div><div class=b style="font-size:52px">Which would you read first?</div><div class=foot>DISCORD.GG/DSWNTFF3J3</div>`;
+</script><script src=stars.js></script><script src=border.js></script>
