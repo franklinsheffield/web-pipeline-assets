@@ -1,0 +1,127 @@
+{
+  "app": "getgradients",
+  "version": 1,
+  "name": "Violet Sheets",
+  "generator": {
+    "type": "veil",
+    "params": {
+      "a": [
+        0.18,
+        -0.15
+      ],
+      "b": [
+        0.32,
+        0.62
+      ],
+      "c": [
+        0.62,
+        0.3
+      ],
+      "d": [
+        0.78,
+        1.15
+      ],
+      "flip": false,
+      "focus": 0.5,
+      "crisp": 0.9,
+      "reach": 0.65,
+      "soft": 0.35,
+      "rim": 0.7,
+      "rimc": "#fff4f6",
+      "rimw": 0.25,
+      "shadow": 0.65,
+      "shadoww": 0.4,
+      "halo": 0,
+      "haloc": "#6a5cff",
+      "haloW": 0.4,
+      "glow": 0,
+      "glowc": "#ffffff",
+      "glowr": 0.35,
+      "curl": 0.25,
+      "depth": 0.15,
+      "blend": 0.5
+    },
+    "seed": 5
+  },
+  "colors": {
+    "stops": [
+      {
+        "id": "stop_mxw6589h1d0gp27",
+        "color": "#1a0b3d",
+        "alpha": 1,
+        "pos": 0,
+        "x": 0.8500031777210963,
+        "y": 0.6479789700772872
+      },
+      {
+        "id": "stop_mxw66z7q1d81nvh",
+        "color": "#1a0b3d",
+        "alpha": 1,
+        "pos": 1,
+        "x": 0.1499968222789036,
+        "y": 0.3520210299227129
+      }
+    ],
+    "interpolation": "oklab"
+  },
+  "effects": [
+    {
+      "id": "fx_mxw6589h1d7sl37",
+      "type": "grain",
+      "enabled": true,
+      "params": {
+        "amount": 0.025,
+        "size": 1,
+        "mono": true,
+        "animate": true
+      },
+      "mix": 1,
+      "blend": "normal"
+    }
+  ],
+  "animation": {
+    "speed": 1,
+    "loop": true,
+    "duration": 8,
+    "easing": "linear",
+    "direction": 30,
+    "intensity": 0.5,
+    "targets": {
+      "flow": true,
+      "points": true,
+      "colors": false,
+      "effects": true
+    }
+  },
+  "transform": {
+    "x": 0,
+    "y": 0,
+    "scale": 1,
+    "rotation": 0
+  },
+  "mask": {
+    "type": "none",
+    "x": 0.5,
+    "y": 0.5,
+    "size": 0.7,
+    "aspect": 1,
+    "rotation": 0,
+    "radius": 0.12,
+    "sides": 6,
+    "inner": 0.45,
+    "text": "HELLO",
+    "weight": 600,
+    "path": "",
+    "image": null,
+    "imageMode": "alpha",
+    "feather": 0,
+    "invert": false
+  },
+  "canvas": {
+    "width": 2560,
+    "height": 1600,
+    "background": "#000000",
+    "transparent": false
+  },
+  "image": null
+}

@@ -1,0 +1,157 @@
+{
+ "app": "getgradients",
+ "version": 1,
+ "name": "Vaporwave Glass",
+ "generator": {
+  "type": "sheets",
+  "params": {
+   "shape": "plates",
+   "sheets": 5,
+   "depth": 0.9,
+   "spacing": 0.42,
+   "shift": -0.35,
+   "drop": 0.12,
+   "size": 1,
+   "curve": 0.6,
+   "fall": 3,
+   "bend": 0.7,
+   "yaw": -0.8,
+   "pitch": 0.2,
+   "zoom": 1.25,
+   "thickness": 0.55,
+   "density": 0.3,
+   "glassTone": 0.38,
+   "reflect": 0.75,
+   "refract": 0.5,
+   "shine": 0.8,
+   "shadow": 0.6,
+   "haze": 0.3,
+   "dots": 0,
+   "light": 0.9,
+   "strips": 0.6,
+   "iris": 0.15
+  },
+  "seed": 5
+ },
+ "colors": {
+  "stops": [
+   {
+    "id": "stop_vaporwave_0",
+    "color": "#1a0b2e",
+    "alpha": 1,
+    "pos": 0.0,
+    "x": 0.734998072888245,
+    "y": 0.42
+   },
+   {
+    "id": "stop_vaporwave_1",
+    "color": "#2d1650",
+    "alpha": 1,
+    "pos": 0.16666666666666666,
+    "x": 0.734998072888245,
+    "y": 0.42
+   },
+   {
+    "id": "stop_vaporwave_2",
+    "color": "#b967ff",
+    "alpha": 1,
+    "pos": 0.3333333333333333,
+    "x": 0.734998072888245,
+    "y": 0.42
+   },
+   {
+    "id": "stop_vaporwave_3",
+    "color": "#ff6ad5",
+    "alpha": 1,
+    "pos": 0.5,
+    "x": 0.734998072888245,
+    "y": 0.42
+   },
+   {
+    "id": "stop_vaporwave_4",
+    "color": "#ff71ce",
+    "alpha": 1,
+    "pos": 0.6666666666666666,
+    "x": 0.45267629175702556,
+    "y": 0.74
+   },
+   {
+    "id": "stop_vaporwave_5",
+    "color": "#01cdfe",
+    "alpha": 1,
+    "pos": 0.8333333333333334,
+    "x": 0.45267629175702556,
+    "y": 0.74
+   },
+   {
+    "id": "stop_vaporwave_6",
+    "color": "#fff1fb",
+    "alpha": 1,
+    "pos": 1.0,
+    "x": 0.45267629175702556,
+    "y": 0.74
+   }
+  ],
+  "interpolation": "oklab"
+ },
+ "effects": [
+  {
+   "id": "fx_mxw6589h1d7sl37",
+   "type": "grain",
+   "enabled": true,
+   "params": {
+    "amount": 0.025,
+    "size": 1,
+    "mono": true,
+    "animate": true
+   },
+   "mix": 1,
+   "blend": "normal"
+  }
+ ],
+ "animation": {
+  "speed": 1,
+  "loop": true,
+  "duration": 8,
+  "easing": "linear",
+  "direction": 30,
+  "intensity": 0.5,
+  "targets": {
+   "flow": true,
+   "points": true,
+   "colors": false,
+   "effects": true
+  }
+ },
+ "transform": {
+  "x": 0,
+  "y": 0,
+  "scale": 1,
+  "rotation": 0
+ },
+ "mask": {
+  "type": "none",
+  "x": 0.5,
+  "y": 0.5,
+  "size": 0.7,
+  "aspect": 1,
+  "rotation": 0,
+  "radius": 0.12,
+  "sides": 6,
+  "inner": 0.45,
+  "text": "HELLO",
+  "weight": 600,
+  "path": "",
+  "image": null,
+  "imageMode": "alpha",
+  "feather": 0,
+  "invert": false
+ },
+ "canvas": {
+  "width": 2560,
+  "height": 1600,
+  "background": "#000000",
+  "transparent": false
+ },
+ "image": null
+}

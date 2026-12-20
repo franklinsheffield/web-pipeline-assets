@@ -1,0 +1,139 @@
+{
+ "app": "getgradients",
+ "version": 1,
+ "name": "Cyberpunk Watercolor",
+ "generator": {
+  "type": "watercolor",
+  "params": {
+   "flow": 0.55,
+   "spread": 0.6,
+   "softness": 0.35,
+   "bleed": 0.55,
+   "pigment": 0.55,
+   "texture": 0.5,
+   "variation": 0.5
+  },
+  "seed": 5
+ },
+ "colors": {
+  "stops": [
+   {
+    "id": "stop_cyberpunk_0",
+    "color": "#07060b",
+    "alpha": 1,
+    "pos": 0.0,
+    "x": 0.734998072888245,
+    "y": 0.42
+   },
+   {
+    "id": "stop_cyberpunk_1",
+    "color": "#140f22",
+    "alpha": 1,
+    "pos": 0.16666666666666666,
+    "x": 0.734998072888245,
+    "y": 0.42
+   },
+   {
+    "id": "stop_cyberpunk_2",
+    "color": "#ff2a6d",
+    "alpha": 1,
+    "pos": 0.3333333333333333,
+    "x": 0.734998072888245,
+    "y": 0.42
+   },
+   {
+    "id": "stop_cyberpunk_3",
+    "color": "#05d9e8",
+    "alpha": 1,
+    "pos": 0.5,
+    "x": 0.734998072888245,
+    "y": 0.42
+   },
+   {
+    "id": "stop_cyberpunk_4",
+    "color": "#39ff14",
+    "alpha": 1,
+    "pos": 0.6666666666666666,
+    "x": 0.45267629175702556,
+    "y": 0.74
+   },
+   {
+    "id": "stop_cyberpunk_5",
+    "color": "#fcee0a",
+    "alpha": 1,
+    "pos": 0.8333333333333334,
+    "x": 0.45267629175702556,
+    "y": 0.74
+   },
+   {
+    "id": "stop_cyberpunk_6",
+    "color": "#f2f0ff",
+    "alpha": 1,
+    "pos": 1.0,
+    "x": 0.45267629175702556,
+    "y": 0.74
+   }
+  ],
+  "interpolation": "oklab"
+ },
+ "effects": [
+  {
+   "id": "fx_mxw6589h1d7sl37",
+   "type": "grain",
+   "enabled": true,
+   "params": {
+    "amount": 0.025,
+    "size": 1,
+    "mono": true,
+    "animate": true
+   },
+   "mix": 1,
+   "blend": "normal"
+  }
+ ],
+ "animation": {
+  "speed": 1,
+  "loop": true,
+  "duration": 8,
+  "easing": "linear",
+  "direction": 30,
+  "intensity": 0.5,
+  "targets": {
+   "flow": true,
+   "points": true,
+   "colors": false,
+   "effects": true
+  }
+ },
+ "transform": {
+  "x": 0,
+  "y": 0,
+  "scale": 1,
+  "rotation": 0
+ },
+ "mask": {
+  "type": "none",
+  "x": 0.5,
+  "y": 0.5,
+  "size": 0.7,
+  "aspect": 1,
+  "rotation": 0,
+  "radius": 0.12,
+  "sides": 6,
+  "inner": 0.45,
+  "text": "HELLO",
+  "weight": 600,
+  "path": "",
+  "image": null,
+  "imageMode": "alpha",
+  "feather": 0,
+  "invert": false
+ },
+ "canvas": {
+  "width": 2560,
+  "height": 1600,
+  "background": "#000000",
+  "transparent": false
+ },
+ "image": null
+}

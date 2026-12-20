@@ -1,0 +1,135 @@
+{
+ "app": "getgradients",
+ "version": 1,
+ "name": "Swiss Mesh",
+ "generator": {
+  "type": "mesh-static",
+  "params": {
+   "softness": 0.38,
+   "warp": 0.35,
+   "warpScale": 1.4
+  },
+  "seed": 5
+ },
+ "colors": {
+  "stops": [
+   {
+    "id": "stop_swiss_0",
+    "color": "#111111",
+    "alpha": 1,
+    "pos": 0.0,
+    "x": 0.14,
+    "y": 0.6012487690002492
+   },
+   {
+    "id": "stop_swiss_1",
+    "color": "#e30613",
+    "alpha": 1,
+    "pos": 0.16666666666666666,
+    "x": 0.26,
+    "y": 0.7580165615029002
+   },
+   {
+    "id": "stop_swiss_2",
+    "color": "#1449c8",
+    "alpha": 1,
+    "pos": 0.3333333333333333,
+    "x": 0.38,
+    "y": 0.6567677925026512
+   },
+   {
+    "id": "stop_swiss_3",
+    "color": "#6b6b6b",
+    "alpha": 1,
+    "pos": 0.5,
+    "x": 0.5,
+    "y": 0.3987512309997509
+   },
+   {
+    "id": "stop_swiss_4",
+    "color": "#ff4b1f",
+    "alpha": 1,
+    "pos": 0.6666666666666666,
+    "x": 0.62,
+    "y": 0.24198343849709975
+   },
+   {
+    "id": "stop_swiss_5",
+    "color": "#f2f2f2",
+    "alpha": 1,
+    "pos": 0.8333333333333334,
+    "x": 0.74,
+    "y": 0.34323220749734895
+   },
+   {
+    "id": "stop_swiss_6",
+    "color": "#ffffff",
+    "alpha": 1,
+    "pos": 1.0,
+    "x": 0.86,
+    "y": 0.6012487690002492
+   }
+  ],
+  "interpolation": "oklab"
+ },
+ "effects": [
+  {
+   "id": "fx_mxw6589h1d7sl37",
+   "type": "grain",
+   "enabled": true,
+   "params": {
+    "amount": 0.025,
+    "size": 1,
+    "mono": true,
+    "animate": true
+   },
+   "mix": 1,
+   "blend": "normal"
+  }
+ ],
+ "animation": {
+  "speed": 1,
+  "loop": true,
+  "duration": 8,
+  "easing": "linear",
+  "direction": 30,
+  "intensity": 0.5,
+  "targets": {
+   "flow": true,
+   "points": true,
+   "colors": false,
+   "effects": true
+  }
+ },
+ "transform": {
+  "x": 0,
+  "y": 0,
+  "scale": 1,
+  "rotation": 0
+ },
+ "mask": {
+  "type": "none",
+  "x": 0.5,
+  "y": 0.5,
+  "size": 0.7,
+  "aspect": 1,
+  "rotation": 0,
+  "radius": 0.12,
+  "sides": 6,
+  "inner": 0.45,
+  "text": "HELLO",
+  "weight": 600,
+  "path": "",
+  "image": null,
+  "imageMode": "alpha",
+  "feather": 0,
+  "invert": false
+ },
+ "canvas": {
+  "width": 2560,
+  "height": 1600,
+  "background": "#000000",
+  "transparent": false
+ },
+ "image": null
+}
