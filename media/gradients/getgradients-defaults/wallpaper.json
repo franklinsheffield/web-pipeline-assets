@@ -1,0 +1,159 @@
+{
+  "app": "getgradients",
+  "version": 1,
+  "name": "Violet Sheets",
+  "generator": {
+    "type": "wallpaper",
+    "params": {
+      "shape": "s",
+      "c1": [
+        0.56,
+        0.01
+      ],
+      "c2": [
+        0.46,
+        0.16
+      ],
+      "c3": [
+        0.34,
+        0.67
+      ],
+      "c4": [
+        0.3,
+        0.83
+      ],
+      "c5": [
+        0.16,
+        0.98
+      ],
+      "layers": 2,
+      "angle": 0.45,
+      "offset": 0,
+      "center": 0,
+      "bend": 0.5,
+      "round": 0.5,
+      "size": 0.45,
+      "tilt": 0,
+      "open": 0,
+      "facing": 0,
+      "fgap": 0.15,
+      "fbend": 0,
+      "flean": 0,
+      "floor": 0,
+      "spread": 0.16,
+      "vary": 0.4,
+      "blend": 0.6,
+      "mix": "areas",
+      "shift": 0.35,
+      "depth": 0.3,
+      "roll": 0.55,
+      "rollw": 0.4,
+      "fall": 0,
+      "sheen": 0.4,
+      "rim": 0.6,
+      "rimw": 0.3,
+      "iris": 0.2,
+      "shadow": 0.6,
+      "soft": 0.45,
+      "glow": 0,
+      "glowc": "#ff2a55",
+      "tint": 0,
+      "glowpos": [
+        0.45,
+        0.45
+      ],
+      "glowlen": 0.35,
+      "gloss": 0,
+      "dof": 0,
+      "focuspos": [
+        0.6,
+        0.7
+      ],
+      "focus": 0.3,
+      "haze": 0.25,
+      "light": -0.7
+    },
+    "seed": 5
+  },
+  "colors": {
+    "stops": [
+      {
+        "id": "stop_mxw6589h1d0gp27",
+        "color": "#1a0b3d",
+        "alpha": 1,
+        "pos": 0,
+        "x": 0.14,
+        "y": 0.6012487690002492
+      },
+      {
+        "id": "stop_mxw66z7q1d81nvh",
+        "color": "#1a0b3d",
+        "alpha": 1,
+        "pos": 1,
+        "x": 0.86,
+        "y": 0.39875123099975085
+      }
+    ],
+    "interpolation": "oklab"
+  },
+  "effects": [
+    {
+      "id": "fx_mxw6589h1d7sl37",
+      "type": "grain",
+      "enabled": true,
+      "params": {
+        "amount": 0.025,
+        "size": 1,
+        "mono": true,
+        "animate": true
+      },
+      "mix": 1,
+      "blend": "normal"
+    }
+  ],
+  "animation": {
+    "speed": 1,
+    "loop": true,
+    "duration": 8,
+    "easing": "linear",
+    "direction": 30,
+    "intensity": 0.5,
+    "targets": {
+      "flow": true,
+      "points": true,
+      "colors": false,
+      "effects": true
+    }
+  },
+  "transform": {
+    "x": 0,
+    "y": 0,
+    "scale": 1,
+    "rotation": 0
+  },
+  "mask": {
+    "type": "none",
+    "x": 0.5,
+    "y": 0.5,
+    "size": 0.7,
+    "aspect": 1,
+    "rotation": 0,
+    "radius": 0.12,
+    "sides": 6,
+    "inner": 0.45,
+    "text": "HELLO",
+    "weight": 600,
+    "path": "",
+    "image": null,
+    "imageMode": "alpha",
+    "feather": 0,
+    "invert": false
+  },
+  "canvas": {
+    "width": 2560,
+    "height": 1600,
+    "background": "#000000",
+    "transparent": false
+  },
+  "image": null
+}

@@ -1,0 +1,100 @@
+{
+  "app": "getgradients",
+  "version": 1,
+  "name": "Violet Sheets",
+  "generator": {
+    "type": "nebula",
+    "params": {
+      "scale": 1.2,
+      "density": 0.45,
+      "warp": 0.75,
+      "filaments": 0.25,
+      "rim": 1.2,
+      "light": -1.2,
+      "stars": 0.5,
+      "glow": 0.4
+    },
+    "seed": 5
+  },
+  "colors": {
+    "stops": [
+      {
+        "id": "stop_mxw6589h1d0gp27",
+        "color": "#1a0b3d",
+        "alpha": 1,
+        "pos": 0,
+        "x": 0.734998072888245,
+        "y": 0.42
+      },
+      {
+        "id": "stop_mxw66z7q1d81nvh",
+        "color": "#1a0b3d",
+        "alpha": 1,
+        "pos": 1,
+        "x": 0.45267629175702556,
+        "y": 0.74
+      }
+    ],
+    "interpolation": "oklab"
+  },
+  "effects": [
+    {
+      "id": "fx_mxw6589h1d7sl37",
+      "type": "grain",
+      "enabled": true,
+      "params": {
+        "amount": 0.025,
+        "size": 1,
+        "mono": true,
+        "animate": true
+      },
+      "mix": 1,
+      "blend": "normal"
+    }
+  ],
+  "animation": {
+    "speed": 1,
+    "loop": true,
+    "duration": 8,
+    "easing": "linear",
+    "direction": 30,
+    "intensity": 0.5,
+    "targets": {
+      "flow": true,
+      "points": true,
+      "colors": false,
+      "effects": true
+    }
+  },
+  "transform": {
+    "x": 0,
+    "y": 0,
+    "scale": 1,
+    "rotation": 0
+  },
+  "mask": {
+    "type": "none",
+    "x": 0.5,
+    "y": 0.5,
+    "size": 0.7,
+    "aspect": 1,
+    "rotation": 0,
+    "radius": 0.12,
+    "sides": 6,
+    "inner": 0.45,
+    "text": "HELLO",
+    "weight": 600,
+    "path": "",
+    "image": null,
+    "imageMode": "alpha",
+    "feather": 0,
+    "invert": false
+  },
+  "canvas": {
+    "width": 2560,
+    "height": 1600,
+    "background": "#000000",
+    "transparent": false
+  },
+  "image": null
+}
