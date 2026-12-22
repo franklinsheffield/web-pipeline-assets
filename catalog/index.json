@@ -4,21 +4,21 @@
   {
    "kind": "models",
    "label": "Models",
-   "count": 6471,
+   "count": 6806,
    "file": "/library/models.json",
    "href": "/models"
   },
   {
    "kind": "textures",
    "label": "Textures",
-   "count": 520,
+   "count": 1454,
    "file": "/library/textures.json",
    "href": "/models/textures"
   },
   {
    "kind": "hdris",
    "label": "HDRIs",
-   "count": 179,
+   "count": 1015,
    "file": "/library/hdris.json",
    "href": "/models/hdris"
   },
