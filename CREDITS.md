@@ -642,3 +642,8 @@ Photogrammetry/3D scans from Sketchfab, each CC BY 4.0 (https://creativecommons.
 The 448 Kenney and kit-made effect sprites were removed. `effects/` now holds 242 particle-overlay loops rendered procedurally for the kit (CC0 1.0, no credit needed): H.264 MP4, 1280x720, 30 fps, 8 s seamless loops of light on pure black, made for `mix-blend-mode: screen`.
 
 Vecteezy overlays are deliberately NOT stored here: the Vecteezy Free License forbids redistributing the files ("not even for free") and stockpiling downloads. The kit links to a short hand-picked list of Vecteezy and Pixabay clips instead (`src/library/stock-overlays.ts`).
+
+
+## Poly Haven and ambientCG wave (2026-12-22)
+
+335 photoreal models (`models/things/polyhaven-*`), 911 texture sets (`textures/polyhaven-*-tex`, `textures/ambientcg-*`) and 828 HDRI previews (`hdris/polyhaven-*`) from [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com). All CC0 1.0, no credit needed; each author is named in `catalog/*.json`. Files came from the zuujis-cc0 GitHub mirrors at the commits in the catalogue and were optimised for the web (WebP textures at 1K, meshopt geometry). The `.hdr` files themselves are not copied here: the catalogue links to the pinned mirror commit.
